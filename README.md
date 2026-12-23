@@ -1,4 +1,7 @@
 # QiuGreen
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 QiuGreen,a Typecho Theme.
 
 <img src="https://raw.githubusercontent.com/Hegreen/QiuGreen/master/screenshot.png" alt="">
